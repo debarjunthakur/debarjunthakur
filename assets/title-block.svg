@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="Debarjun Thakur, frontend developer and AI systems builder">
+<style>
+  text { font-family: ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; fill: #eaf1ff; }
+  .name { font: 800 58px 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: -1px; }
+  .small { font-size: 12px; fill: #b9c9f0; letter-spacing: 2px; }
+  .amber { fill: #ffb454; }
+  .line { stroke: #cfdcff; stroke-width: 1; fill: none; }
+  .draw { stroke-dasharray: 1000; animation: draw 1.8s ease-out both; }
+  .rise { animation: rise .8s ease-out both; }
+  .cmd { opacity: 0; animation: cycle 9s infinite; }
+  .c2 { animation-delay: 3s; } .c3 { animation-delay: 6s; }
+  .cursor { animation: blink 1s steps(1) infinite; }
+  @keyframes draw { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+  @keyframes cycle { 0%, 32% { opacity: 1; } 33.4%, 100% { opacity: 0; } }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .c1 { opacity: 1; } }
+</style>
+<defs>
+  <pattern id="g" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern>
+  <pattern id="G" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#fff" stroke-opacity=".13"/></pattern>
+</defs>
+<rect width="900" height="360" rx="8" fill="#22409a"/>
+<rect width="900" height="360" rx="8" fill="url(#g)"/>
+<rect width="900" height="360" rx="8" fill="url(#G)"/>
+<rect class="line" x="16" y="16" width="868" height="328" opacity=".5"/>
+
+<path class="line draw" d="M48 56H330M570 56H852M48 48v16M852 48v16"/>
+<path d="M48 56l10-4v8zM852 56l-10-4v8z" fill="#cfdcff"/>
+<text class="small" x="450" y="60" text-anchor="middle">SHEET 00 · TITLE BLOCK</text>
+
+<g class="rise">
+  <text class="name" x="46" y="140" textLength="560" lengthAdjust="spacingAndGlyphs">DEBARJUN THAKUR</text>
+</g>
+<path class="draw" d="M48 160H600" stroke="#ffb454" stroke-width="4" fill="none"/>
+<text x="48" y="192" font-size="19">Frontend Developer &amp; AI Systems Builder</text>
+<text class="small" x="48" y="214">ASANSOL, INDIA · WORKING GLOBALLY</text>
+
+<!-- compass-and-radius construction mark -->
+<g transform="translate(755 150)">
+  <circle class="line draw" r="62"/>
+  <circle class="line" r="40" stroke-dasharray="4 5" opacity=".6"/>
+  <path class="line draw" d="M-80 0H80M0-80V80" opacity=".6"/>
+  <path class="draw" d="M0 0L44-44" stroke="#ffb454" stroke-width="2"/>
+  <circle r="4" fill="#ffb454"/>
+  <text class="small" x="48" y="-52">R62</text>
+</g>
+
+<rect x="48" y="248" width="500" height="70" rx="4" fill="#142763" stroke="#cfdcff" stroke-opacity=".4"/>
+<text class="small" x="64" y="270">TERMINAL</text>
+<g font-size="16">
+  <g class="cmd c1"><text x="64" y="300"><tspan class="amber">$ </tspan>hpt resume api web infra<tspan class="cursor"> ▌</tspan></text></g>
+  <g class="cmd c2"><text x="64" y="300"><tspan class="amber">$ </tspan>pry — version control, my way<tspan class="cursor"> ▌</tspan></text></g>
+  <g class="cmd c3"><text x="64" y="300"><tspan class="amber">$ </tspan>cairn search "open datasets"<tspan class="cursor"> ▌</tspan></text></g>
+</g>
+
+<g transform="translate(586 248)">
+  <path class="line" d="M0 0H266V70H0zM0 35H266M133 0V70"/>
+  <text class="small" x="10" y="15">DRAWN BY</text><text x="10" y="29" font-size="13">D. THAKUR</text>
+  <text class="small" x="143" y="15">SCALE</text><text x="143" y="29" font-size="13">1 : PRODUCTION</text>
+  <text class="small" x="10" y="50">SINCE</text><text x="10" y="64" font-size="13">2023</text>
+  <text class="small" x="143" y="50">SITE</text><text class="amber" x="143" y="64" font-size="13">devtag.fun</text>
+</g>
+</svg>
